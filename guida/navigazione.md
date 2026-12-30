@@ -5,9 +5,11 @@ permalink: /guida/navigazione/
 
 # Navigazione
 
-## Barra in alto
+## Barra dei menu
 
-Nella barra trovi **Aggiungi**, **Home**, **Calendario** e, con l'ingranaggio, **Impostazioni**. Puoi passare alla pagina vicina anche scorrendo dal bordo dello schermo.
+La barra sta in basso e resta visibile mentre scorri. Per spostarla in alto vai in **Impostazioni → Aspetto → Barra dei menu**.
+
+Ci trovi **Aggiungi**, **Home**, **Calendario** e, con l'ingranaggio, **Impostazioni**. Puoi passare alla pagina vicina anche scorrendo dal bordo dello schermo.
 
 ## Pagine dalla Home
 
@@ -24,9 +26,10 @@ Qui trovi:
 - **Pulisci tutto**, per ripartire da zero;
 - categorie e voci;
 - sicurezza: blocco dell'app e PIN di recupero;
-- aspetto: temi e riduzione degli effetti;
+- aspetto: temi, posizione della barra dei menu e riduzione degli effetti;
 - la guida introduttiva;
-- le licenze dei componenti usati.
+- le licenze dei componenti usati;
+- l'informativa privacy, che si apre nel browser.
 
 ## Widget
 
