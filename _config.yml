@@ -1,0 +1,6 @@
+title: Gyna
+description: Guida all'uso, supporto e privacy policy
+lang: it
+theme: jekyll-theme-primer
+exclude:
+  - README.md
