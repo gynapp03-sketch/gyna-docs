@@ -13,7 +13,7 @@ Ci trovi **Aggiungi**, **Home**, **Calendario** e, con l'ingranaggio, **Impostaz
 
 ## Pagine dalla Home
 
-Sotto il titolo della Home ci sono **Saldi**, **Abbonamenti**, **Prestiti** e **Report**. Le stesse voci sono in cima a quelle pagine, con quella aperta evidenziata.
+Sotto il titolo della Home ci sono **Saldi**, **Periodiche**, **Prestiti** e **Report**. Le stesse voci sono in cima a quelle pagine, con quella aperta evidenziata.
 
 Le **Previsioni** si aprono dal riquadro **Prossimi 30 giorni**.
 

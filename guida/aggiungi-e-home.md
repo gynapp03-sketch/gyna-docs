@@ -17,8 +17,14 @@ permalink: /guida/aggiungi-e-home/
 ## Registra una spesa di ieri
 
 1. Tocca l'icona del calendario vicino a Salva.
-2. Scegli data e ora nel passato.
+2. Scegli il giorno.
 3. Salva: il movimento va nel giorno scelto.
+
+## Aggiungi un movimento al mese che stai guardando
+
+1. In Home, accanto a **Movimenti**, tocca il pulsante **＋** con il nome del mese.
+2. Scegli il giorno: il calendario si apre già su quel mese.
+3. Completa l'inserimento in **Aggiungi** e salva. La data scelta è indicata nella pagina: con la ✕ torni a oggi.
 
 ## Metti in programma un movimento futuro
 

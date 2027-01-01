@@ -5,7 +5,7 @@ permalink: /guida/prestiti-saldi-periodiche/
 
 # Prestiti, saldi e spese periodiche
 
-Apri queste pagine dalle voci **Prestiti**, **Saldi** e **Abbonamenti** in Home.
+Apri queste pagine dalle voci **Prestiti**, **Saldi** e **Periodiche** in Home.
 
 ## Saldi
 
@@ -36,7 +36,7 @@ Un prestito cambia il saldo del conto, ma non entra tra spese ed entrate. Con **
 
 ## Spese periodiche
 
-1. In **Nuovo abbonamento** scrivi nome, importo, metodo, voce e frequenza.
+1. In **Nuova spesa periodica** scrivi nome, importo, metodo, voce e frequenza.
 2. Scegli il **primo addebito** e salva.
 
 Gli addebiti scaduti si registrano da soli quando apri l'app, compresi gli arretrati. Un avviso ti dice quanti sono.
