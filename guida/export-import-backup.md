@@ -26,14 +26,14 @@ Nella card **Backup cifrato (.enc)** tocca **Imposta** e scegli una passphrase d
 
 Tocca **Crea .enc** e salva il file fuori dal telefono, per esempio su Drive.
 
-Puoi attivare anche il **backup periodico**: ogni giorno l'app salva una copia al suo interno. Comoda per tornare indietro, ma sparisce se disinstalli: ogni tanto condividi una copia all'esterno.
+Puoi attivare anche il **backup periodico**: quando apri l'app e sono passate 24 ore dall'ultima, Gyna salva una copia al suo interno. Tiene le ultime 7 e cancella da sola le più vecchie. Sono comode per tornare indietro, ma spariscono se disinstalli: ogni tanto condividi una copia all'esterno.
 
 ### Ripristina
 
 - **Ripristina .enc**: scegli il file e, se serve, scrivi la passphrase.
-- **Ripristina ultimo backup interno**: usa la copia più recente salvata dall'app.
+- **Ripristina una copia interna**: scegli tra le copie salvate dall'app, dalla più recente.
 
-Il ripristino **aggiunge** i dati a quelli presenti, senza cancellare nulla. Ripeterlo non crea doppioni.
+Se sul telefono ci sono già dei dati, scegli tu: **Aggiungi** li tiene e salta i doppioni, **Sostituisci tutto** li cancella dopo averne salvato una copia interna.
 
 Il backup contiene movimenti, categorie, conti, prestiti, spese periodiche, voci previste e preferenze principali. Non contiene il blocco dell'app, il PIN di recupero e i consensi.
 
