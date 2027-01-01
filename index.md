@@ -23,3 +23,4 @@ Registra una spesa in pochi secondi. I tuoi movimenti restano cifrati sul telefo
 
 - [Supporto](supporto.md)
 - [Privacy policy](privacy.md) (italiano e inglese)
+- [Termini d'uso](terms.md) (italiano e inglese)

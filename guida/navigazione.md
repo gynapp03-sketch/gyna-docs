@@ -29,7 +29,7 @@ Qui trovi:
 - aspetto: temi, posizione della barra dei menu e riduzione degli effetti;
 - la guida introduttiva;
 - le licenze dei componenti usati;
-- l'informativa privacy, che si apre nel browser.
+- l'informativa privacy e i termini d'uso, che si aprono nel browser.
 
 ## Widget
 
