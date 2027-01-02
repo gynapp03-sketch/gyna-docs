@@ -19,8 +19,9 @@ Registra una spesa in pochi secondi. I tuoi movimenti restano cifrati sul telefo
 - [Export, import e backup](guida/export-import-backup.md)
 - [Domande frequenti](guida/domande-frequenti.md)
 
-## Aiuto e privacy
+## Aiuto, privacy e novità
 
 - [Supporto](supporto.md)
 - [Privacy policy](privacy.md) (italiano e inglese)
 - [Termini d'uso](terms.md) (italiano e inglese)
+- [Novità delle versioni](novita.md) (italiano e inglese)
