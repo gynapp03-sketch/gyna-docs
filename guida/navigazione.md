@@ -26,10 +26,18 @@ Qui trovi:
 - **Pulisci tutto**, per ripartire da zero;
 - categorie e voci;
 - sicurezza: blocco dell'app e PIN di recupero;
-- aspetto: temi, posizione della barra dei menu e riduzione degli effetti;
+- aspetto: temi, sfondo personale, posizione della barra dei menu e riduzione degli effetti;
 - la guida introduttiva;
 - le licenze dei componenti usati;
-- l'informativa privacy e i termini d'uso, che si aprono nel browser.
+- l'informativa privacy, i termini d'uso e le novità di ogni versione, che si aprono nel browser.
+
+## Usa una tua foto come sfondo
+
+1. Apri **Impostazioni → Aspetto → Sfondo personale** e tocca **Scegli una foto**.
+2. Scegli un'immagine JPG, PNG o WebP.
+3. Con **Velo sulla foto** decidi quanto si vede: se i testi si leggono male, scegli **Forte**.
+
+La foto resta dentro l'app e non entra nel backup `.enc`: su un nuovo telefono va scelta di nuovo. Per toglierla tocca **Rimuovi sfondo**.
 
 ## Widget
 

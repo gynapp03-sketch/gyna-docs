@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Privacy Policy — Gyna
 
-*Ultimo aggiornamento: 28 dicembre 2026*
+*Ultimo aggiornamento: 1 gennaio 2027*
 
 ## Italiano
 
@@ -43,6 +43,11 @@ né statistiche di utilizzo.
   eventuale nota. Decidi tu se salvarlo. Gyna non legge il calendario e non
   chiede permessi. Se il tuo calendario è sincronizzato, l'evento viene inviato
   al servizio che usi (ad esempio Google Calendar) e segue le sue regole.
+- **Sfondo personale:** se scegli una foto come sfondo, Gyna ne conserva una copia
+  nella memoria privata dell'app. La copia non è cifrata, non viene inviata e non
+  entra nei backup. L'app vede solo la foto che scegli, non la tua galleria. La
+  copia viene eliminata quando tocchi "Rimuovi sfondo", cambi foto o disinstalli
+  l'app.
 - **Impronta o volto:** la verifica è svolta dal sistema operativo. Gyna ne
   riceve solo l'esito.
 
@@ -144,6 +149,11 @@ or usage statistics.
   decide whether to save it. Gyna does not read your calendar and does not ask for
   permissions. If your calendar is synced, the event is sent to the service you
   use (for example Google Calendar) and follows its rules.
+- **Personal background:** if you choose a photo as the background, Gyna keeps a
+  copy in the app's private storage. The copy is not encrypted, is never sent and is
+  not included in backups. The app only sees the photo you choose, not your gallery.
+  The copy is deleted when you tap "Rimuovi sfondo", change the photo or uninstall
+  the app.
 - **Fingerprint or face:** verification is performed by the operating system.
   Gyna only receives the result.
 

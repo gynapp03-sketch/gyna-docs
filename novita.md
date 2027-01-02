@@ -9,6 +9,15 @@ permalink: /novita/
 
 Cosa cambia in ogni versione di Gyna, dalla più recente.
 
+### Versione 0.12.0
+
+*2 gennaio 2027*
+
+- Sfondo personale: scegli una tua foto da Impostazioni → Aspetto. Resta solo sul telefono.
+- I pulsanti di Aggiungi hanno lo stesso bordo del tema scelto.
+- L'importo che stai scrivendo usa il carattere del tema.
+- Novità di ogni versione raggiungibili dalle Impostazioni.
+
 ### Versione 0.11.5
 
 *1 gennaio 2027*
@@ -54,6 +63,15 @@ Prima versione di Gyna!
 ## English
 
 What changes in each version of Gyna, latest first. The app is currently in Italian only.
+
+### Version 0.12.0
+
+*2 January 2027*
+
+- Personal background: pick one of your photos in Settings. It stays on your phone only.
+- Buttons on the add screen now share the border of the chosen theme.
+- The amount you are typing uses the theme font.
+- What's new in each version, available from Settings.
 
 ### Version 0.11.5
 
